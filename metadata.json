@@ -1,0 +1,5 @@
+{
+  "name": "PGC Mozambique Accounting",
+  "description": "Mobile accounting system based on the Mozambique General Accounting Plan (PGC).",
+  "requestFramePermissions": ["microphone"]
+}
